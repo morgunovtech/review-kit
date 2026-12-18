@@ -5,6 +5,7 @@ import html
 import pathlib
 import re
 import shutil
+import sys
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -99,6 +100,8 @@ def main():
         for p in prompts:
             z.write(p, f"review-kit/{p.name}")
         z.writestr(f"review-kit/{GUIDE}", guide)
+    # The guide's name is Cyrillic: a console in another encoding prints it escaped instead of failing.
+    sys.stdout.reconfigure(errors="backslashreplace")
     for f in sorted(DIST.iterdir()):
         print(f.name, f.stat().st_size)
 

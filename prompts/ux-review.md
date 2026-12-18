@@ -188,7 +188,8 @@ of its limit is not a finding — put it under small things as "measure it", wit
 - 7.2 Before the person gives a phone number, a location or a photo, it is said what happens to it and who
   will see it. What is promised about privacy ("we do not share your number") matches what the screens
   show — if a screen shows the number to everyone, that is a 🔴 finding. A mismatch you only suspect is
-  not 🔴: report it as 🟠 "check this", and say what on which screen would confirm or clear it.
+  not a finding: put it first under **Not checked** and say what on which screen would confirm or clear
+  it.
 - 7.3 Costs and conditions are stated before the last step, or it is plainly said that it is free.
 - 7.4 Content is visibly fresh: cards and stories have dates; what is no longer current is marked or gone.
 - 7.5 There is one visible place to report a problem or say thanks.
@@ -227,7 +228,7 @@ Write it in the language the user writes in, headings included.
 
 ## Verdict
 [One of: a newcomer does the main task without help / does it, but stumbles in N places / most likely
-gives up at step N.] [Two or three sentences why.]
+gives up at step N / cannot be said: step N was not shown.] [Two or three sentences why.]
 **Checks:** ✅ n · ❌ n · ⚠️ not checked n
 
 ## The path

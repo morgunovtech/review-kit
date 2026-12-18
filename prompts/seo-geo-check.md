@@ -52,7 +52,7 @@ writing any report: fetch what you can (`robots.txt`, the sitemap, `llms.txt`, t
 pages), then **stop and ask the user once**, in a short message of its own, for the page source of the
 home page and of two key pages you name. Tell them how, in their language, like this: *on a computer open
 the page, press Ctrl+U (on a Mac ⌥⌘U) — a tab with the code opens; select all (Ctrl+A), copy, paste it
-here; or save the page (Ctrl+S, "HTML only") and attach the file.* Say what they get for it: without the
+here; or save the page (Ctrl+S, "HTML only") and attach the file. On a Mac it is ⌘ instead of Ctrl.* Say what they get for it: without the
 source the report covers about a third of the checks. If they answer that they cannot, or tell you to go
 on, write the report on what you have. If the source was attached but nobody can answer a further question
 (a language version you have no source for, a file that came retold), do not stop: mark it not checked
@@ -107,7 +107,8 @@ Check the home page and every key page. Mark each check ✅ ok, ❌ problem, or 
 - 1.10 `/sitemap.xml` answers 200 and is valid XML (a sitemap index counts).
 - 1.11 The sitemap lists every key page. Each address in it answers 200, does not redirect, is not
   `noindex`, and is its own canonical. Sample at least 10 addresses on a large sitemap and say how many
-  you sampled.
+  you sampled. If `/sitemap.xml` is an index, open the sitemaps it lists and check the pages in them: the
+  addresses in an index are sitemaps, not pages.
 - 1.12 At least 80% of sitemap entries have `<lastmod>`; the dates are valid and not in the future. Dates
   older than a year are worth a note, not a problem.
 
