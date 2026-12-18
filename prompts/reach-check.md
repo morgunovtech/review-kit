@@ -169,6 +169,7 @@ tables. A part that does not apply to this product is left out.
 
 ## A link from a friend
 [What the receiver sees for the home page and for one item; what to fix.]
+For the developer: [tag, page, link — one line under each thing that is fixed on the site]
 
 ## Where these people are
 | Place | Alive? (facts) | Rules | What to bring there |
@@ -196,6 +197,9 @@ assistants, places that did not open — each with how the owner checks it in on
 4. Useful first: whatever goes into a community must be worth reading for someone who never opens the
    link.
 5. The owner's decisions and accounts: you propose and draft, they choose and publish.
-6. End with one closing message: which of the first three to prepare — a rewritten title and description,
+6. Whatever is fixed on the site itself — a link preview, a page that answers a search phrase, a forwarded
+   link that meets a sign-up form — gets a line "For the developer: …" right under it, in any section.
+7. A deliberate decision of the owner is not a finding. Record it once as "intentional".
+8. End with one closing message: which of the first three to prepare — a rewritten title and description,
    a text for one community, or the list of counts to collect — and, with it, anything you had to assume
    and whether a phrase people really type is missing from your list.

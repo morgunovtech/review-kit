@@ -363,6 +363,10 @@ titles and descriptions. Each with one line: where it goes.]
 
 ### robots.txt that lets search and AI assistants in
 
+A bot that has a group of its own reads only that group and ignores the rules under `*`. So the paths
+closed to everyone are repeated in every group; put the site's real private paths in place of `/admin/`
+and `/api/`, or drop those lines if there are none.
+
 ```
 User-agent: *
 Allow: /
@@ -371,27 +375,21 @@ Disallow: /api/
 
 # AI search bots: allowed, so the site can be cited in answers
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: Claude-SearchBot
-Allow: /
-
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
-# AI training crawlers: the owner's choice. To refuse training, replace Allow with Disallow
-# in this group only; the search bots above stay allowed.
+# AI training crawlers: the owner's choice. To refuse training, replace the three rule lines
+# of this group with "Disallow: /"; the search bots above stay allowed.
 User-agent: GPTBot
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 Sitemap: https://example.org/sitemap.xml
 ```

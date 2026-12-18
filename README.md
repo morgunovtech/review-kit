@@ -2,7 +2,7 @@
 
 Four checks of a small product — a website, a mobile app — written as instruction files for an AI
 assistant. Attach one file to a chat, write one sentence, get a report in plain language with a line for
-the developer under every finding.
+the developer under what has to be fixed.
 
 No terminal and no programming. The trial runs were made with Claude. Other assistants were not tried: it
 takes one that can open links and look at pictures.
@@ -83,12 +83,12 @@ a report, a short one.
 ## What to do with the report
 
 - **Start with the red.** 🔴 is what stops a person from doing the main thing, or where the product says
-  something untrue. 🟠 gets in the way but does not stop. A dot is a small thing. Every report ends with
-  "first three" — start there.
+  something untrue. 🟠 gets in the way but does not stop. A dot is a small thing. The UX and reach
+  reports end with "First three" — start there; in the other two start with the red findings.
 - **Look at the red with your own eyes.** An assistant can be wrong. Sizes and contrast from a screenshot
   are an estimate, not a measurement. Open the screen in question and see whether it is so.
-- **Hand it to the developer as it is.** Under every finding there is a line "For the developer" —
-  forward that. The SEO report ends with ready files and snippets, each with a note where it goes.
+- **Hand it to the developer as it is.** In the product, UX and SEO reports every finding has a line "For the
+  developer" — forward that; the reach report has it under what is fixed on the site. The SEO report ends with ready files and snippets, each with a note where it goes.
 - **The section "Not checked" is your list.** It holds what the assistant could not see and how to check
   it by hand in one step.
 - **The section "Only you"** holds what needs your accounts and decisions: the search engines' consoles,
@@ -96,8 +96,9 @@ a report, a short one.
 - **Go on in the same chat.** "Rewrite the texts for screen 3", "prepare the whole llms.txt", "say this to
   the developer in fewer words" — the assistant remembers the report.
 - **If something is done on purpose**, say so: "this is deliberate". It is recorded once and not raised
-  again.
-- **After the fixes run the same check again** in a new chat. Compare what left the red.
+  again in that chat.
+- **After the fixes run the same check again** in a new chat. A new chat does not know the old one: list
+  what is done on purpose in the first message. Compare what left the red.
 
 ## What the checks do not do
 
@@ -154,7 +155,7 @@ python3 -I -B scripts/check.py
 ```
 
 The check CI runs: every instruction file has its name and description, the archives hold what this
-README says, the two READMEs have the same sections. Python 3.10 or newer.
+README says, the two READMEs have the same sections in the same order. Python 3.10 or newer.
 
 ## Deploy
 
@@ -163,7 +164,7 @@ None. Every version is a GitHub Release with the archives built from its commit.
 ## What it creates outside the repo
 
 Nothing: no bot, no key, no server, no DNS record, no hosted project. To remove the project, delete the
-repository on GitHub (its releases go with it) and its row in `~/PROJECTS.md`.
+repository on GitHub: its releases go with it.
 
 ---
 

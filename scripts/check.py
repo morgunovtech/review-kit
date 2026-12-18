@@ -11,6 +11,25 @@ PROMPTS = sorted((ROOT / "prompts").glob("*.md"))
 GUIDE = "review-kit/Как пользоваться.html"
 errors = []
 
+# The sections of the two READMEs, in order: English, Russian. A section added, renamed or moved in one
+# file is added, renamed or moved in the other and here.
+SECTIONS = [
+    ("What it does", "Что делает"),
+    ("How to run", "Как запустить"),
+    ("In which order", "В каком порядке"),
+    ("How to take screenshots for the UX review", "Как снять скриншоты для UX"),
+    ("Page source for the SEO check", "Код страницы для проверки SEO"),
+    ("What to do with the report", "Что делать с отчётом"),
+    ("What the checks do not do", "Чего эти проверки не делают"),
+    ("Where this comes from", "Откуда это"),
+    ("Privacy", "Приватность"),
+    ("Tech stack", "Стек"),
+    ("Run locally", "Запуск локально"),
+    ("Tests", "Тесты"),
+    ("Deploy", "Деплой"),
+    ("What it creates outside the repo", "Что проект создаёт снаружи"),
+]
+
 
 def check(ok, message):
     if not ok:
@@ -34,8 +53,9 @@ for p in PROMPTS:
     for readme in ("README.md", "README.ru.md"):
         check(f"`{p.name}`" in (ROOT / readme).read_text(encoding="utf-8"), f"{readme} does not name {p.name}")
 
-en, ru = headings(ROOT / "README.md"), headings(ROOT / "README.ru.md")
-check(len(en) == len(ru), f"README.md has {len(en)} sections, README.ru.md has {len(ru)}")
+for readme, column in (("README.md", 0), ("README.ru.md", 1)):
+    want = ["## " + pair[column] for pair in SECTIONS]
+    check(headings(ROOT / readme) == want, f"{readme}: its sections are not those of SECTIONS, in that order")
 
 built = subprocess.run([sys.executable, "-I", "-B", str(ROOT / "build.py")], capture_output=True, text=True)
 check(built.returncode == 0, f"build.py failed: {built.stderr.strip()[-300:]}")
