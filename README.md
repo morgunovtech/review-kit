@@ -165,8 +165,12 @@ None. Every version is a GitHub Release with the archives built from its commit.
 
 ## What it creates outside the repo
 
-Nothing: no bot, no key, no server, no DNS record, no hosted project. To remove the project, delete the
-repository on GitHub: its releases go with it.
+- SonarQube Cloud: the project `morgunovtech_review-kit`. The service's GitHub App analyses every
+  repository of the account by itself; there is no config and no token in the repo. Teardown: delete the
+  project on sonarcloud.io.
+
+Nothing else: no bot, no key, no server, no DNS record, no hosted project. To remove the project, delete
+the repository on GitHub — its releases go with it — and the SonarQube Cloud project.
 
 ---
 
