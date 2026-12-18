@@ -6,8 +6,7 @@ on:
   pull_request:
 
 jobs:
-  # Private repos on the free plan get no GitHub secret scanning; this job
-  # fills the gap for every project made from the template.
+  # gitleaks over the pushed commits.
   secrets:
     name: secrets
     # The action lists the PR's commits through the API; the default token
@@ -17,15 +16,17 @@ jobs:
       pull-requests: read
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: morgunovtech/ci/secrets@e15f22a8588b366f3458bcd79165a8dc7839ef50 # v0.3.1
 
-  # Add the project's own checks here. Ready-made layouts to copy from:
-  #   Python bot (ruff, pytest, pip-audit, docker build) — Tofs_DevOps_bot/.github/workflows/ci.yml
-  #   Static site / Pages Functions — about-me-page/.github/workflows/ci.yml
-  #   Vite + TS app with browser smoke — FoundYou/.github/workflows/ci.yml
-  #   Node + node:test + npm audit — good-pass/.github/workflows/ci.yml
+  # The instruction files, the archives and the two READMEs: scripts/check.py.
+  check:
+    name: check
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -I -B scripts/check.py
