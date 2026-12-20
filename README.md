@@ -85,8 +85,8 @@ a report, a short one.
 
 - **Start with the red.** 🔴 is what stops a person from doing the main thing, or where the product says
   something untrue. 🟠 gets in the way but does not stop. A dot is a small thing. The UX and reach
-  reports end with "First three" — start there. In the product report start with its first section, what to
-  fix before showing the product to anyone; in the SEO report, with the red findings.
+  reports have a section "First three" — start there. In the product report start with its first list of
+  findings, what to fix before showing the product to anyone; in the SEO report, with the red findings.
 - **Look at the red with your own eyes.** An assistant can be wrong. Sizes and contrast from a screenshot
   are an estimate, not a measurement. Open the screen in question and see whether it is so.
 - **Hand it to the developer as it is.** In the product, UX and SEO reports every finding has a line "For the
