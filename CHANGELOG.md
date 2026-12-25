@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-25
+
+- The guide, also as the page in `review-kit.zip`, starts with what the four checks answer, what you need,
+  what was tried and what a report cannot promise.
+- The guide says where to start in each of the four reports.
+
 ## 0.1.0 — 2026-12-18
 
 The first release: four checks of a small product as instruction files for an AI assistant.
