@@ -1,11 +1,18 @@
 # review-kit
 
-Four checks of a small product — a website, a mobile app — written as instruction files for an AI
-assistant. Attach one file to a chat, write one sentence, get a report in plain language with a line for
-the developer under what has to be fixed.
+Four instruction files with which an AI assistant checks your website or mobile app: is it clear what it
+is, can a newcomer use it, do search engines and AI assistants see it, and how can people come across it.
+Attach one file to a chat, write one sentence, get a report in plain language.
 
-No terminal and no programming. The trial runs were made with Claude. Other assistants were not tried: it
-takes one that can open links and look at pictures.
+No terminal and no programming. For people who run a small product themselves: under what has to be fixed
+there is a line you can forward to your developer.
+
+- **What you need:** an assistant that can open links and look at pictures. The files are free; the
+  assistant works on your own account and its limits.
+- **What was tried:** each check once, with Claude, in December 2026, on the author's own public sites. Not
+  tried: other assistants, a native mobile app.
+- **What it is not:** a report is an assistant's opinion of what it could see. It can be wrong, and a good
+  SEO report is no promise of a place in search or in an assistant's answers.
 
 <!-- repo-only -->
 **License:** [MIT](LICENSE) · [Русская версия](README.ru.md)
